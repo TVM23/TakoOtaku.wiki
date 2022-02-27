@@ -10,6 +10,22 @@ Link de como subir tus cambios al repositorio https://unipython.com/como-hacer-u
 
 link de libro Git para control de versiones https://git-scm.com/book/es/v2/Inicio---Sobre-el-Control-de-Versiones-Acerca-del-Control-de-Versiones
 
+***
+
+1. Verifique su rama actual con el comando:
+
+`git branch`
+
+Mostrará su nombre de sucursal actual con un asterisco (*) al lado del nombre.
+
+2. Luego actualice su sucursal local con la sucursal remota:
+
+`git pull Origin branchname` (Este es el nombre de la sucursal con asteriscos)
+
+3. Ahora puede enviar su código al repositorio remoto si ya ha confirmado sus cambios locales con el comando:
+
+`git Push Origin branchname`
+
 Bifurcaciones (branches)
 ![image](https://user-images.githubusercontent.com/99370198/155821901-d0b39a32-c324-4222-8dd5-bdb4da131a16.png)
 Cada quien tiene su propia rama para hacer Commits con su nombre
