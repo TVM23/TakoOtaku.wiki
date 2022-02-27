@@ -27,7 +27,9 @@ Mostrará su nombre de sucursal actual con un asterisco (*) al lado del nombre.
 `git Push Origin branchname`
 
 Bifurcaciones (branches)
-![image](https://user-images.githubusercontent.com/99370198/155821901-d0b39a32-c324-4222-8dd5-bdb4da131a16.png)
+
+![bifurcaciones](https://user-images.githubusercontent.com/72405344/155866496-6f11fde9-9f26-4700-86a5-2c064f03fe9e.png)
+
 Cada quien tiene su propia rama para hacer Commits con su nombre
 
 ***
